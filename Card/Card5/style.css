@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+  
+  body {
+    background-color: #f4f4f4;
+    color: #000;
+  }
+  
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #f4f4f4;
+  }
+  
+  .logo {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  .nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+    font-weight: 500;
+    position: relative;
+  }
+  
+  .nav-links a:hover {
+    text-decoration: underline;
+  }
+  
+  .contact {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .email-btn {
+    padding: 8px 15px;
+    background: #fff;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    border: 1px solid #ccc;
+  }
+  
+  /* HERO SECTION */
+  .hero {
+    text-align: center;
+    margin-top: 80px;
+  }
+  
+  .hero h1 {
+    font-size: 70px;
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -2px;
+  }
+  
+  .subtext {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #444;
+  }
+  
+  .profile-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    object-fit: cover;
+    margin-top: 40px;
+  }
+  

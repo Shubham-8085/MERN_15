@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#box1{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    position: relative;
+    animation-name: AB;
+    animation-duration: 2s;
+    animation-delay: 1s;
+    animation-fill-mode: forwards;
+    animation-iteration-count:infinite;
+    /* animation: alternate; */
+    animation-timing-function: linear;
+}
+#box2{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(203, 132, 132);
+    position: relative;
+    animation-name: AB;
+    animation-duration: 2s;
+    /* animation-delay: 1s; */
+    animation-fill-mode: forwards;
+    animation-iteration-count:infinite;
+    /* animation: alternate; */
+    animation-timing-function: ease-out;
+}
+@keyframes AB{
+    from{
+        left: 0;
+    }
+    to{
+        left: 80%;
+    }
+}
